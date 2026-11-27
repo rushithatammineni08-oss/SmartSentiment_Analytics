@@ -302,7 +302,7 @@ Install the following software before running the application:
 ### Step 1: Clone the Repository
 
 ```bash
-git clone [SmartSentiment Analytics – GitHub Repository](https://github.com/rushithatammineni08-oss/SmartSentiment_Analytics).git
+git clone https://github.com/rushithatammineni08-oss/SmartSentiment_Analytics.git
 ```
 
 ### Step 2: Open the Project
@@ -419,6 +419,6 @@ The project also provides a foundation for future improvements using advanced ma
 
 **GitHub Repository:**
 
-[SmartSentiment Analytics – GitHub Repository](https://github.com/rushithatammineni08-oss/SmartSentiment_Analytics)
+https://github.com/rushithatammineni08-oss/SmartSentiment_Analytics
 
 ---
