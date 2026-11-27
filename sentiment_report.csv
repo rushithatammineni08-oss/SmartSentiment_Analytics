@@ -1,0 +1,6 @@
+﻿Row,Text,Sentiment,Positive Score,Negative Score,Neutral Score,Compound Score
+1,I love this product. It is fantastic!,Positive,0.618,0.0,0.382,0.8439
+2,The service was terrible and disappointing.,Negative,0.0,0.612,0.388,-0.743
+3,The delivery arrived today.,Neutral,0.0,0.0,1.0,0.0
+4,Excellent quality and amazing experience!,Positive,0.722,0.0,0.278,0.8313
+5,I am very unhappy with this purchase.,Negative,0.0,0.34,0.66,-0.4754
